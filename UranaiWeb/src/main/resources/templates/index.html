@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>占いの館</title>
+	<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+	<main>
+		<h1>占いの館へようこそ</h1>
+		<form th:action="@{/fortune}" method="post">
+			<button type="submit">今日の運勢を占う</button>
+		</form>
+	</main>
+</body>
+
+</html>
